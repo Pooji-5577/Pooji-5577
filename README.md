@@ -1,7 +1,6 @@
-
 <h1 align="center">Hi, I'm Poojitha Gobburu 👋</h1>
 
-<h3 align="center">Physics (Hons) Student · Deep Learning Researcher</h3>
+<h3 align="center">Physics (Hons) Student · Solar & Atmospheric Physics · Scientific ML</h3>
 
 <p align="center">
 <a href="https://linkedin.com/in/poojitha-gobburu"><img src="https://img.shields.io/badge/LINKEDIN-POOJITHA--GOBBURU-0A66C2?style=for-the-badge"></a>
@@ -15,8 +14,7 @@
 
 - 🔭 **Research Intern** at the **National Atmospheric Research Laboratory (NARL)**, Department of Space, Government of India (Dec 2026 to Mar 2027)
 - 🎓 **B.Sc. (Hons) Physics** at **MIT World Peace University**, Pune (2024 to 2028)
-- 🛰️ Applying machine learning to space and atmospheric data: Aditya-L1 solar X-rays and Mie lidar profiles
-- 🔬 Interested in how far deep learning models can be trusted beyond their test data: **generalisation under distribution shift** and **uncertainty estimation**
+- 🛰️ Working with real instrument data: **Aditya-L1 SoLEXS** solar X-rays and **Mie lidar** atmospheric profiles
 - 📏 I report limitations next to every result
 - 📱 **3 apps live** on the App Store and Play Store, built in Kotlin Multiplatform at Globonexo International and Couture Services
 - 🌍 Worked with clients in **India, Germany and Singapore**
@@ -25,13 +23,23 @@
 
 ---
 
+## 🔭 Research interests
+
+- ☀️ **Solar physics and space weather:** solar flares, X-ray light curves, flare nowcasting and forecasting
+- 🌫️ **Atmospheric physics and remote sensing:** lidar profiles of aerosols and clouds
+- 📡 **Signal processing for noisy instrument data:** adaptive filtering and denoising
+- 🔬 **Trustworthy scientific ML:** how far models hold up beyond their test data, with **uncertainty estimation**
+- 🐍 **Open-source scientific Python:** learning to contribute to tools that physicists use every day
+
+---
+
 ## 🏗️ Things I've built
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Solar Flare Forecasting](https://github.com/Pooji-5577/REPO-NAME) | Flare nowcasting and 30-minute forecasting from Aditya-L1 SoLEXS X-ray data. AUC 0.988 nowcasting, 0.615 forecasting | Python, Astropy, FITS, scikit-learn |
 | [Visual Speech Recognition](https://github.com/Pooji-5577/REPO-NAME) | 3D-CNN that reads lip movement across video frames (MIRACL-VC1, 20 classes). 91.56% test accuracy. Unseen-speaker performance is not yet measured | Python, PyTorch, OpenCV |
 | [FraudX](https://github.com/Pooji-5577/REPO-NAME) | Explainable payment fraud detection with a human-in-the-loop review interface. ROC-AUC 0.909 and PR-AUC 0.550 on 590,540 transactions | XGBoost, SHAP, FastAPI, Streamlit, Supabase |
-| [Solar Flare Forecasting](https://github.com/Pooji-5577/REPO-NAME) | Flare nowcasting and 30-minute forecasting from Aditya-L1 SoLEXS X-ray data. AUC 0.988 nowcasting, 0.615 forecasting | Python, Astropy, FITS, scikit-learn |
 | [CIFAR-10 CNN](https://github.com/Pooji-5577/REPO-NAME) | Study of how much a small CNN overfits and whether dropout closes the gap. Test accuracy 0.772 | Python, PyTorch |
 | [textdistance in Rust](https://github.com/Pooji-5577/REPO-NAME) | Ported a 30+ algorithm Python library to a Rust core, verified against its tests | Rust, Python |
 | Ambel POS, Carry On, SmackCheck | Mobile and web products built from Figma to delivery for clients in India, Germany and Singapore. 2 apps live on the App Store and Play Store | Kotlin Multiplatform, Figma |
@@ -101,4 +109,4 @@
 
 ---
 
-<p align="center">💬 Open to research internships in deep learning, scientific ML and computer vision. Reach out on LinkedIn or email.</p>
+<p align="center">💬 Open to research internships in solar and atmospheric physics, scientific ML and deep learning. Reach out on LinkedIn or email.</p>
