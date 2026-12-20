@@ -1,4 +1,4 @@
-## Hi there 👋
+
 <h1 align="center">Hi, I'm Poojitha Gobburu 👋</h1>
 
 <h3 align="center">Physics (Hons) Student · Deep Learning Researcher</h3>
