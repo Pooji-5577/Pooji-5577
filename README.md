@@ -18,7 +18,8 @@
 - 🛰️ Applying machine learning to space and atmospheric data: Aditya-L1 solar X-rays and Mie lidar profiles
 - 🔬 Interested in how far deep learning models can be trusted beyond their test data: **generalisation under distribution shift** and **uncertainty estimation**
 - 📏 I report limitations next to every result
-- 📱 Built iOS and Android apps in Kotlin Multiplatform at Globonexo International and Couture Services
+- 📱 **2 apps live** on the App Store and Play Store, built in Kotlin Multiplatform at Globonexo International and Couture Services
+- 🌍 Worked with clients in **India, Germany and Singapore**
 - 🏆 Ranked **#370 of 4,459** in HackerRank Orchestrate (Dec 2026)
 - 🌱 Seeking a **Summer 2027 research internship**
 
@@ -33,7 +34,7 @@
 | [Solar Flare Forecasting](https://github.com/Pooji-5577/REPO-NAME) | Flare nowcasting and 30-minute forecasting from Aditya-L1 SoLEXS X-ray data. AUC 0.988 nowcasting, 0.615 forecasting | Python, Astropy, FITS, scikit-learn |
 | [CIFAR-10 CNN](https://github.com/Pooji-5577/REPO-NAME) | Study of how much a small CNN overfits and whether dropout closes the gap. Test accuracy 0.772 | Python, PyTorch |
 | [textdistance in Rust](https://github.com/Pooji-5577/REPO-NAME) | Ported a 30+ algorithm Python library to a Rust core, verified against its tests | Rust, Python |
-| Ambel POS, Carry On, SmackCheck | Mobile and web products built from Figma to delivery at Couture Services | Kotlin Multiplatform, Figma |
+| Ambel POS, Carry On, SmackCheck | Mobile and web products built from Figma to delivery for clients in India, Germany and Singapore. 2 apps live on the App Store and Play Store | Kotlin Multiplatform, Figma |
 
 ---
 
