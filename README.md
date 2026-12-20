@@ -1,170 +1,103 @@
 ## Hi there 👋
-<h1 align="center">Poojitha Gobburu</h1>
+<h1 align="center">Hi, I'm Poojitha Gobburu 👋</h1>
+
+<h3 align="center">Physics (Hons) Student · Deep Learning Researcher</h3>
 
 <p align="center">
-<b>B.Sc. (Hons) Physics @ MIT World Peace University, Pune</b><br>
-Deep learning · Uncertainty estimation · Scientific machine learning
-</p>
-
-<p align="center">
-<a href="https://linkedin.com/in/poojitha-gobburu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:poojitha.gobburu@mitwpu.edu.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://linkedin.com/in/poojitha-gobburu"><img src="https://img.shields.io/badge/LINKEDIN-POOJITHA--GOBBURU-0A66C2?style=for-the-badge"></a>
+<a href="mailto:poojitha.gobburu@mitwpu.edu.in"><img src="https://img.shields.io/badge/EMAIL-POOJITHA.GOBBURU@MITWPU.EDU.IN-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<img src="https://komarev.com/ghpvc/?username=Pooji-5577&label=PROFILE%20VIEWS&color=7c3aed&style=for-the-badge">
 </p>
 
 ---
 
-## About me
+## 🧠 About me
 
-I work on how far deep learning models can be trusted beyond their test data.
-I build and audit CNN pipelines, apply machine learning to space and atmospheric
-data, and report limitations next to every result.
-
-- **Research interests:** computer vision, generalisation under distribution shift, uncertainty estimation, scientific machine learning
-- **Now:** research intern at the **National Atmospheric Research Laboratory (NARL)**, Department of Space, Government of India (Dec 2026 to Mar 2027)
-- **Looking for:** a Summer 2027 research internship
-
----
-
-## Current research
-
-**Mie lidar denoising at NARL**
-
-Working in the lidar group of Dr. K. Raghunath, Gadanki, on backscatter profiles of cirrus clouds and aerosols.
-The aim is to compare Kalman and RLS adaptive filters with a 1D-CNN denoiser on photon-count Mie lidar data, with calibrated uncertainty.
+- 🔭 **Research Intern** at the **National Atmospheric Research Laboratory (NARL)**, Department of Space, Government of India (Dec 2026 to Mar 2027)
+- 🎓 **B.Sc. (Hons) Physics** at **MIT World Peace University**, Pune (2024 to 2028)
+- 🛰️ Applying machine learning to space and atmospheric data: Aditya-L1 solar X-rays and Mie lidar profiles
+- 🔬 Interested in how far deep learning models can be trusted beyond their test data: **generalisation under distribution shift** and **uncertainty estimation**
+- 📏 I report limitations next to every result
+- 📱 Built iOS and Android apps in Kotlin Multiplatform at Globonexo International and Couture Services
+- 🏆 Ranked **#370 of 4,459** in HackerRank Orchestrate (Dec 2026)
+- 🌱 Seeking a **Summer 2027 research internship**
 
 ---
 
-## Highlights
+## 🏗️ Things I've built
 
-| | |
-|---|---|
-| HackerRank Orchestrate (Dec 2026) | Ranked **#370 of 4,459** for building and deploying an AI agent |
-| Paytm Build for India AI Hackathon 2026 | **Top 130 of 2,000+** applicants, selected for the Bangalore edition |
-| ISRO Bharatiya Antariksh Hackathon 2026 | Solar flare nowcasting and forecasting on Aditya-L1 X-ray data |
-| Razorpay AI Buildathon 2026 | Built FraudX for the AI Risk Manager track |
-| Port Mortem Hackathon | Ported a 30+ algorithm Python library to a Rust core |
-
----
-
-## Selected projects
-
-### Visual speech recognition with a 3D-CNN
-
-[Repository](https://github.com/Pooji-5577/REPO-NAME)
-
-**Question:** can a 3D-CNN learn to classify visual speech from mouth movement across video frames?
-
-- 3,000 clips, 15 speakers, 20 classes (10 words, 10 phrases), 15 frames per clip, 48 x 30 greyscale mouth crops
-- Three Conv3D blocks (32/64/128 filters), 256-unit dense layer, dropout, trained with Adam
-- **91.56% test accuracy** (88.22% validation), stratified 70/15/15 split
-- **Limitation:** speakers overlap across splits, so unseen-speaker performance is not yet measured
-
-`Python` `PyTorch` `NumPy` `OpenCV` `scikit-learn`
-
-### FraudX: explainable payment fraud detection
-
-[Repository](https://github.com/Pooji-5577/REPO-NAME)
-
-**Question:** can every fraud-risk score come with evidence, so humans stay in control of payment actions?
-
-- XGBoost on IEEE-CIS (590,540 transactions, 3.5% fraud) with a chronological 70/30 split
-- **ROC-AUC 0.909 and PR-AUC 0.550**, ahead of random forest (0.467) and logistic regression (0.251)
-- Threshold chosen on a validation window: 79.8% recall at 17.8% precision
-- SHAP explanations inside a human-in-the-loop review interface
-
-`Python` `XGBoost` `SHAP` `FastAPI` `Streamlit` `Supabase`
-
-### Solar flare forecasting with Aditya-L1 SoLEXS
-
-[Repository](https://github.com/Pooji-5577/REPO-NAME)
-
-**Question:** do solar X-ray observations support flare nowcasting and 30-minute forecasting?
-
-- Processed FITS data from the Solar Low Energy X-ray Spectrometer into temporal and spectral features
-- Compared logistic regression, random forest, gradient boosting and ensembles
-- **AUC 0.988 for nowcasting and 0.615 for time-separated forecasting**
-- **Limitation:** detector labels are not independently verified flare ground truth
-
-`Python` `Astropy` `FITS` `pandas` `scikit-learn`
-
-### CIFAR-10: how much does a small CNN overfit?
-
-[Repository](https://github.com/Pooji-5577/REPO-NAME)
-
-**Question:** does dropout close the gap between training and held-out data?
-
-- Without dropout: training accuracy 0.924 while validation loss rose from 0.855 to 1.485
-- With dropout: validation loss 0.706 and **test accuracy 0.772**
-
-`Python` `PyTorch`
-
-### textdistance ported to Rust
-
-[Repository](https://github.com/Pooji-5577/REPO-NAME)
-
-Ported the 30+ algorithm `textdistance` Python library to a Rust core and verified it against the original tests (Port Mortem Hackathon).
-
-`Rust` `Python`
+| Project | What it does | Stack |
+|---|---|---|
+| [Visual Speech Recognition](https://github.com/Pooji-5577/REPO-NAME) | 3D-CNN that reads lip movement across video frames (MIRACL-VC1, 20 classes). 91.56% test accuracy. Unseen-speaker performance is not yet measured | Python, PyTorch, OpenCV |
+| [FraudX](https://github.com/Pooji-5577/REPO-NAME) | Explainable payment fraud detection with a human-in-the-loop review interface. ROC-AUC 0.909 and PR-AUC 0.550 on 590,540 transactions | XGBoost, SHAP, FastAPI, Streamlit, Supabase |
+| [Solar Flare Forecasting](https://github.com/Pooji-5577/REPO-NAME) | Flare nowcasting and 30-minute forecasting from Aditya-L1 SoLEXS X-ray data. AUC 0.988 nowcasting, 0.615 forecasting | Python, Astropy, FITS, scikit-learn |
+| [CIFAR-10 CNN](https://github.com/Pooji-5577/REPO-NAME) | Study of how much a small CNN overfits and whether dropout closes the gap. Test accuracy 0.772 | Python, PyTorch |
+| [textdistance in Rust](https://github.com/Pooji-5577/REPO-NAME) | Ported a 30+ algorithm Python library to a Rust core, verified against its tests | Rust, Python |
+| Ambel POS, Carry On, SmackCheck | Mobile and web products built from Figma to delivery at Couture Services | Kotlin Multiplatform, Figma |
 
 ---
 
-## Experience
+## 🏆 Hackathons (2026)
 
-**App Developer, Globonexo International** (Apr 2026 to Nov 2026)
-
-Built iOS and Android apps in Kotlin Multiplatform, including API integration, testing and debugging.
-
-**App Developer and Web Developer, Couture Services Pvt. Ltd.** (Oct 2025 to Mar 2026)
-
-Designed and built mobile and web products from Figma to delivery, including Ambel POS, Carry On and SmackCheck.
+- 🥇 **HackerRank Orchestrate:** ranked #370 of 4,459 for building and deploying an AI agent
+- 💰 **Paytm Build for India AI Hackathon:** top 130 of 2,000+ applicants (Bangalore)
+- 🛰️ **ISRO Bharatiya Antariksh Hackathon:** solar flare forecasting on Aditya-L1 data
+- 💳 **Razorpay AI Buildathon:** built FraudX for the AI Risk Manager track
+- 🦀 **Port Mortem:** porting `textdistance` to Rust
 
 ---
 
-## Tech stack
+## 🧰 Tech stack
 
-**Machine learning**
+**AI / ML · Deep Learning**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-
-CNNs, 3D CNNs, RNNs, LSTMs, Transformers, SHAP, RAG, LLM APIs
+![SHAP](https://img.shields.io/badge/SHAP-333333?style=flat)
+![RAG](https://img.shields.io/badge/RAG-4B0082?style=flat)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=flat)
 
 **Scientific computing**
 
-Python, MATLAB, Astropy, FITS, time-series analysis
-
-**Software and data**
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat)
+![Astropy](https://img.shields.io/badge/Astropy-FF5D01?style=flat)
+![FITS](https://img.shields.io/badge/FITS-444444?style=flat)
+![Time series](https://img.shields.io/badge/Time_series-2E8B57?style=flat)
+
+**Languages and frameworks**
+
+![Kotlin](https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0A7BBB?style=flat)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat)
+
+**Data and infra**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-
-REST APIs, WebSockets, HTTP, TCP, SQL, ETL and ELT pipelines, Kotlin Multiplatform
-
-**DevOps and cloud**
-
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 
-CI/CD pipelines, Kubernetes, Apache Kafka
+---
+
+## 📈 GitHub stats
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Pooji-5577&theme=dark&hide_border=true&background=1F2029">
+</p>
 
 ---
 
-## Education
-
-**B.Sc. (Hons) Physics**, MIT World Peace University, Pune (2024 to 2028, expected)
-
-Coursework: Artificial Intelligence and Machine Learning, Computational Physics, Quantum Physics, Mathematical Methods of Physics
-
----
-
-<p align="center"><i>Open to Summer 2027 research internships. Feel free to reach out.</i></p>
+<p align="center">💬 Open to research internships in deep learning, scientific ML and computer vision. Reach out on LinkedIn or email.</p>
