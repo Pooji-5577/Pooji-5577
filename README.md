@@ -18,7 +18,7 @@
 - 🛰️ Applying machine learning to space and atmospheric data: Aditya-L1 solar X-rays and Mie lidar profiles
 - 🔬 Interested in how far deep learning models can be trusted beyond their test data: **generalisation under distribution shift** and **uncertainty estimation**
 - 📏 I report limitations next to every result
-- 📱 **2 apps live** on the App Store and Play Store, built in Kotlin Multiplatform at Globonexo International and Couture Services
+- 📱 **3 apps live** on the App Store and Play Store, built in Kotlin Multiplatform at Globonexo International and Couture Services
 - 🌍 Worked with clients in **India, Germany and Singapore**
 - 🏆 Ranked **#370 of 4,459** in HackerRank Orchestrate (Dec 2026)
 - 🌱 Seeking a **Summer 2027 research internship**
